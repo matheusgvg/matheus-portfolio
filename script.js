@@ -142,17 +142,17 @@ function handleNavbarScroll() {
     if (!navbar) return;
     
     if (window.scrollY > 100) {
-        navbar.style.background = 'rgba(30, 27, 46, 0.98)';
-        navbar.style.boxShadow = '0 2px 20px rgba(138, 43, 226, 0.1)';
+        navbar.style.background = 'rgba(11, 15, 25, 0.98)';
+        navbar.style.boxShadow = '0 4px 24px rgba(0, 0, 0, 0.4)';
     } else {
-        navbar.style.background = 'rgba(30, 27, 46, 0.95)';
+        navbar.style.background = 'rgba(11, 15, 25, 0.85)';
         navbar.style.boxShadow = 'none';
     }
 }
 
 // ===== FUNÇÃO PARA ANIMAÇÃO DE ELEMENTOS NO SCROLL =====
 function animateOnScroll() {
-    const elements = document.querySelectorAll('.tech-card, .project-card, .social-link');
+    const elements = document.querySelectorAll('.tech-card, .project-card, .social-link, .highlight-card');
     
     elements.forEach(element => {
         const elementTop = element.getBoundingClientRect().top;
@@ -197,7 +197,7 @@ function copyEmail() {
         return;
     }
     
-    const email = 'shiroicrypto@gmail.com';
+    const email = 'mathvieira2608@gmail.com';
     
     // Verificar se a API Clipboard está disponível
     if (navigator.clipboard && window.isSecureContext) {

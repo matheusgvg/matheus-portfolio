@@ -1,7 +1,7 @@
 {
-  "name": "shiroi-portfolio",
+  "name": "matheus-portfolio",
   "version": "0.0.1",
-  "description": "Portfólio pessoal moderno e responsivo de Matheus (Shiroi), desenvolvedor de sistemas",
+  "description": "Portfólio pessoal de Matheus Vieira, desenvolvedor back-end",
   "main": "index.html",
   "scripts": {
     "start": "python -m http.server 8000",
@@ -23,19 +23,19 @@
     "purple-theme"
   ],
   "author": {
-    "name": "Matheus (Shiroi)",
-    "email": "shiroicrypto@gmail.com",
-    "url": "https://github.com/ShiroiCrypto"
+    "name": "Matheus Vieira",
+    "email": "mathvieira2608@gmail.com",
+    "url": "https://github.com/matheusgvg"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ShiroiCrypto/shiroi-portfolio.git"
+    "url": "https://github.com/matheusgvg/matheus-portfolio.git"
   },
   "bugs": {
-    "url": "https://github.com/ShiroiCrypto/shiroi-portfolio/issues"
+    "url": "https://github.com/matheusgvg/matheus-portfolio/issues"
   },
-  "homepage": "https://github.com/ShiroiCrypto/shiroi-portfolio#readme",
+  "homepage": "https://github.com/matheusgvg/matheus-portfolio#readme",
   "engines": {
     "node": ">=14.0.0"
   },

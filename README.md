@@ -1,10 +1,10 @@
-# shiroi-portfolio
+# matheus-portfolio
 
 [![Version](https://img.shields.io/badge/version-v0.0.1-purple.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/status-active-brightgreen.svg)]()
 
-Portfólio pessoal moderno e responsivo de Matheus (Shiroi), estudante de Desenvolvimento de Sistemas no SENAI. Apresenta seus conhecimentos em JavaScript, Node.js, Java, bancos de dados (MySQL, SQLite), projetos como "Aether" (IA espacial) e formas de contato. Site seguro e responsivo com paleta roxa, desenvolvido para facilitar a apresentação profissional e pessoal no GitHub.
+Portfólio pessoal moderno e responsivo de Matheus Vieira, estudante de Desenvolvimento de Sistemas no SENAI. Apresenta seus conhecimentos em JavaScript, Node.js, Java, bancos de dados (MySQL, SQLite), projetos como "Aether" (IA espacial) e formas de contato. Site seguro e responsivo, desenvolvido para facilitar a apresentação profissional no GitHub.
 
 ## 📋 Índice
 
@@ -86,4 +86,4 @@ Veja o [CHANGELOG.md](CHANGELOG.md) para um histórico completo de todas as muda
 
 ---
 
-Desenvolvido com ❤️ e muito café por Shiroi
+Desenvolvido por Matheus Vieira

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shiroi - Portfólio</title>
+    <title>Matheus Vieira | Desenvolvedor Back-end</title>
     
     <!-- Meta tags de segurança -->
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
@@ -16,39 +16,42 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none';">
     
     <!-- Preload de recursos críticos -->
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" as="style">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
     
     <!-- Recursos externos -->
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
     
     <!-- Meta tags para SEO e compartilhamento -->
-    <meta name="description" content="Portfólio de Matheus (Shiroi), desenvolvedor de sistemas focado em JavaScript, Node.js, Java e bancos de dados. Projetos: Aether IA e site pessoal.">
-    <meta name="keywords" content="desenvolvedor, JavaScript, Node.js, Java, MySQL, SQLite, portfólio, Shiroi">
-    <meta name="author" content="Matheus (Shiroi)">
+    <meta name="description" content="Portfólio de Matheus Vieira, desenvolvedor back-end especializado em JavaScript, Node.js, Java e bancos de dados. Projetos reais e código limpo.">
+    <meta name="keywords" content="Matheus Vieira, desenvolvedor back-end, JavaScript, Node.js, Java, MySQL, SQLite, portfólio">
+    <meta name="author" content="Matheus Vieira">
     
     <!-- Open Graph -->
-    <meta property="og:title" content="Shiroi - Portfólio">
-    <meta property="og:description" content="Portfólio de Matheus (Shiroi), desenvolvedor de sistemas">
+    <meta property="og:title" content="Matheus Vieira | Desenvolvedor Back-end">
+    <meta property="og:description" content="Portfólio de Matheus Vieira — desenvolvedor back-end focado em APIs, bancos de dados e aplicações web.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://shiroi-portfolio.vercel.app">
+    <meta property="og:url" content="https://matheus-portfolio.vercel.app">
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Shiroi - Portfólio">
-    <meta name="twitter:description" content="Portfólio de Matheus (Shiroi), desenvolvedor de sistemas">
+    <meta name="twitter:title" content="Matheus Vieira | Desenvolvedor Back-end">
+    <meta name="twitter:description" content="Portfólio de Matheus Vieira — desenvolvedor back-end focado em APIs, bancos de dados e aplicações web.">
 </head>
 <body>
     <!-- Menu de Navegação -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="#home">Shiroi</a>
+                <a href="#home" aria-label="Matheus Vieira — Início">
+                    <span class="logo-short">MV.</span>
+                    <span class="logo-full">Matheus Vieira</span>
+                </a>
             </div>
             <div class="nav-menu" id="nav-menu">
                 <a href="#home" class="nav-link">Home</a>
@@ -70,13 +73,14 @@
         <div class="hero-container">
             <div class="hero-content">
                 <div class="hero-avatar">
-                  <img src="/img/1.jpg" alt="Foto de Matheus Vieira - Desenvolvedor" />
+                    <img src="/img/1.jpg" alt="Foto de Matheus Vieira - Desenvolvedor" />
                 </div>
+                <p class="hero-badge">Disponível para oportunidades</p>
                 <h1 class="hero-title">Matheus Vieira</h1>
-                <h2 class="hero-subtitle">Shiroi</h2>
+                <p class="hero-subtitle">Desenvolvedor <span>Back-end</span></p>
                 <p class="hero-description">
-                    Desenvolvedor em formação com foco em backend e aplicações web.
-                    Experiência prática com JavaScript, Node.js, Java e bancos de dados relacionais (MySQL e SQLite).
+                    Construo aplicações web e APIs com JavaScript, Node.js e Java.
+                    Busco minha primeira oportunidade para aplicar o que aprendo em projetos reais e entregar valor desde o primeiro dia.
                 </p>
                 <div class="hero-buttons">
                     <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
@@ -89,48 +93,48 @@
     <!-- Seção Sobre -->
     <section id="sobre" class="about">
         <div class="container">
-            <h2 class="section-title">Sobre Mim</h2>
+            <div class="section-header">
+                <span class="section-label">Sobre</span>
+                <h2 class="section-title">Quem sou eu</h2>
+                <p class="section-subtitle">Desenvolvedor em formação, focado em entregar código limpo e soluções que funcionam.</p>
+            </div>
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        Sou um desenvolvedor apaixonado por tecnologia e inovação. Atualmente cursando Desenvolvimento 
-                        de Sistemas no SENAI, tenho dedicado meu tempo ao estudo e prática de tecnologias web modernas, incluindo JavaScript, Node.js, Java e bancos de dados relacionais (MySQL, SQLite).
+                        Cursando Desenvolvimento de Sistemas no SENAI, dedico meu tempo à prática de tecnologias web modernas — JavaScript, Node.js, Java e bancos de dados relacionais.
                     </p>
                     <p>
-                        Minha jornada na programação começou com a curiosidade de entender como as coisas funcionam 
-                        na web. Hoje, foco meus estudos em JavaScript, Node.js, Java e bancos de dados relacionais, 
-                        sempre buscando aprender novas tecnologias e metodologias.
+                        Minha jornada começou com a curiosidade de entender como a web funciona. Hoje, transformo essa curiosidade em projetos reais, como o Aether: uma IA disponível como bot no Discord e como aplicação web.
                     </p>
                     <p>
-                        Um dos meus projetos mais interessantes é o "Aether", uma IA com visual espacial disponível em duas versões: 
-                        como bot do Discord e como site web. O Aether Bot oferece navegação inteligente, respostas contextuais 
-                        e interação via chat no Discord. O Aether Site proporciona uma interface web focada em privacidade, 
-                        leveza e personalização para uma experiência fluida e moderna.
-                    </p>
-                    <p>
-                        Acredito que a tecnologia tem o poder de transformar ideias em realidade, e estou sempre 
-                        em busca de novos desafios que me permitam crescer como desenvolvedor e contribuir para 
-                        a comunidade tech.
+                        Busco minha primeira oportunidade profissional para crescer em equipe, aprender com mentores experientes e contribuir com entregas consistentes.
                     </p>
                     <div class="senai-curriculo">
-                        <h4>📚 Componentes Curriculares do Curso SENAI</h4>
+                        <h4>Formação — SENAI Desenvolvimento de Sistemas</h4>
                         <ul>
-                            <li>📝 Comunicação e Redação Técnica</li>
-                            <li>⚡ Fundamentos de Eletroeletrônica Aplicada</li>
-                            <li>🧠 Lógica de Programação</li>
-                            <li>💡 Criatividade e Ideação em Projetos de Inovação</li>
-                            <li>🌐 Internet das Coisas (IoT)</li>
-                            <li>📱 Programação de Aplicativos</li>
-                            <li>🗄️ Banco de Dados (MySQL, SQLite)</li>
-                            <li>🧩 Modelagem de Projetos de Inovação</li>
-                            <li>👨‍💻 Desenvolvimento de Sistemas</li>
-                            <li>🔧 Manutenção de Sistemas</li>
-                            <li>🧱 Modelagem de Sistemas</li>
-                            <li>🧪 Prototipagem de Negócios Inovadores</li>
-                            <li>🚀 Implantação de Sistemas</li>
-                            <li>🧾 Teste de Sistemas</li>
-                            <li>🏁 Implementação de Negócios Inovadores</li>
+                            <li>Lógica de Programação</li>
+                            <li>Desenvolvimento de Sistemas</li>
+                            <li>Banco de Dados (MySQL, SQLite)</li>
+                            <li>Programação de Aplicativos</li>
+                            <li>Modelagem de Sistemas</li>
+                            <li>Teste e Implantação de Sistemas</li>
+                            <li>Internet das Coisas (IoT)</li>
+                            <li>Comunicação e Redação Técnica</li>
                         </ul>
+                    </div>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <h4>Formação Técnica</h4>
+                        <p>Desenvolvimento de Sistemas no SENAI, com foco em backend, bancos de dados e aplicações web.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>Projeto Destaque — Aether</h4>
+                        <p>IA com bot Discord e site web. Navegação inteligente, respostas contextuais e interface focada em privacidade.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>O que busco</h4>
+                        <p>Primeira oportunidade como desenvolvedor júnior ou estagiário, em equipe que valorize aprendizado e entrega.</p>
                     </div>
                 </div>
             </div>
@@ -140,7 +144,11 @@
     <!-- Seção Tecnologias -->
     <section id="tecnologias" class="technologies">
         <div class="container">
-            <h2 class="section-title">Tecnologias</h2>
+            <div class="section-header">
+                <span class="section-label">Stack</span>
+                <h2 class="section-title">Tecnologias</h2>
+                <p class="section-subtitle">Ferramentas que utilizo no dia a dia para construir e entregar projetos.</p>
+            </div>
             <div class="tech-grid">
                 <div class="tech-card">
                     <i class="fab fa-js-square"></i>
@@ -189,7 +197,11 @@
     <!-- Seção Projetos -->
     <section id="projetos" class="projects">
         <div class="container">
-            <h2 class="section-title">Projetos</h2>
+            <div class="section-header">
+                <span class="section-label">Portfólio</span>
+                <h2 class="section-title">Projetos</h2>
+                <p class="section-subtitle">Aplicações que desenvolvi para colocar em prática o que aprendo.</p>
+            </div>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image">
@@ -208,10 +220,10 @@
                             <span class="tech-tag">IA</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/ShiroiCrypto/Aether" class="btn btn-small">
-                                <i class="fab fa-github"></i> Repositório
+                            <a href="https://github.com/matheusgvg/Aether" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> GitHub
                             </a>
-                            <a href="https://discord.gg/cqTEq3re6D" class="btn btn-small btn-secondary" target="_blank">
+                            <a href="https://discord.gg/cqTEq3re6D" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-discord"></i> Discord
                             </a>
                         </div>
@@ -235,10 +247,10 @@
                             <span class="tech-tag">CSS</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/ShiroiCrypto/aether-site" class="btn btn-small">
-                                <i class="fab fa-github"></i> Repositório
+                            <a href="https://github.com/matheusgvg/aether-site" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> GitHub
                             </a>
-                            <a href="https://aether-site-ten.vercel.app" class="btn btn-small btn-secondary" target="_blank">
+                            <a href="https://aether-site-ten.vercel.app" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
                                 <i class="fas fa-external-link-alt"></i> Demo
                             </a>
                         </div>
@@ -249,10 +261,10 @@
                         <i class="fas fa-globe"></i>
                     </div>
                     <div class="project-content">
-                        <h3>Site em Construção</h3>
+                        <h3>Portfólio Pessoal</h3>
                         <p>
-                            Meu site pessoal em desenvolvimento, hospedado na Discloud. 
-                            Tecnologias: Node.js, JavaScript, HTML, CSS.
+                            Site pessoal responsivo com design moderno, hospedado na Vercel.
+                            Desenvolvido com HTML, CSS e JavaScript puro.
                         </p>
                         <div class="project-tech">
                             <span class="tech-tag">Node.js</span>
@@ -261,12 +273,11 @@
                             <span class="tech-tag">CSS</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/ShiroiCrypto/shiroi-portfolio" class="btn btn-small">
-                                <i class="fab fa-github"></i> Repositório
+                            <a href="https://github.com/matheusgvg/matheus-portfolio" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> GitHub
                             </a>
-                        <div class="project-links">
-                            <a href="https://shiroi-portfolio.vercel.app" class="btn btn-small btn-secondary" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> Acessar
+                            <a href="https://matheus-portfolio.vercel.app" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-external-link-alt"></i> Demo
                             </a>
                         </div>
                     </div>
@@ -275,21 +286,21 @@
         </div>
     </section>
 
-    <!--  -->
     <!-- Seção Contato -->
     <section id="contato" class="contact">
         <div class="container">
-            <h2 class="section-title">Contato</h2>
+            <div class="section-header">
+                <span class="section-label">Contato</span>
+                <h2 class="section-title">Vamos conversar</h2>
+                <p class="section-subtitle">Aberto a oportunidades, projetos e conexões. Escolha o canal que preferir.</p>
+            </div>
             <div class="contact-content">
-                <div class="contact-info">
-                    <p>Vamos conversar! Entre em contato através das minhas redes sociais:</p>
-                </div>
                 <div class="social-links">
-                    <a href="https://github.com/ShiroiCrypto" class="social-link" title="GitHub">
+                    <a href="https://github.com/matheusgvg" class="social-link" title="GitHub">
                         <i class="fab fa-github"></i>
                         <span>GitHub</span>
                     </a>
-                    <a href="https://www.linkedin.com/in/matheus-vieira-273904374/" class="social-link" title="LinkedIn">
+                    <a href="https://www.linkedin.com/in/matheusgvg/" class="social-link" title="LinkedIn">
                         <i class="fab fa-linkedin"></i>
                         <span>LinkedIn</span>
                     </a>
@@ -301,7 +312,7 @@
                         <i class="fab fa-discord"></i>
                         <span>Discord</span>
                     </a>
-                    <a href="mailto:shiroicrypto@gmail.com" class="social-link" title="Email">
+                    <a href="mailto:mathvieira2608@gmail.com" class="social-link" title="Email">
                         <i class="fas fa-envelope"></i>
                         <span>Email</span>
                     </a>
@@ -317,9 +328,7 @@
                 <p class="footer-quote" id="footer-quote">
                     "A tecnologia é melhor quando une as pessoas." - Matt Mullenweg
                 </p>
-                <p class="footer-copyright">
-                    © 2024 Shiroi. Desenvolvido com ❤️ e muito café.
-                </p>
+                <p class="footer-copyright">© 2026 Matheus Vieira</p>
             </div>
         </div>
     </footer>
