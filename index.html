@@ -3,112 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matheus Vieira — Desenvolvedor de Sistemas</title>
-    
-    <!-- Meta tags de segurança -->
+    <title>Matheus Vieira — Desenvolvedor Full-Stack, IA e IoT</title>
+
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
     <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
     <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
-    
-    <!-- Content Security Policy -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none';">
-    
-    <!-- Preload de recursos críticos -->
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" as="style">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
-    
-    <!-- Recursos externos -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
-    
-    <!-- Meta tags para SEO e compartilhamento -->
-    <meta name="description" content="Portfólio de Matheus Vieira, desenvolvedor de sistemas focado em JavaScript, Node.js, Java e bancos de dados. Projetos: Aether IA e site pessoal.">
-    <meta name="keywords" content="desenvolvedor, JavaScript, Node.js, Java, MySQL, SQLite, portfólio, Matheus Vieira">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2318181b'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%23fafafa' text-anchor='middle'>M</text></svg>">
+
+    <meta name="description" content="Matheus Vieira — técnico em Desenvolvimento de Sistemas pelo SENAI Betim, bolsista destaque e orador da turma. Projetos reais com React, Next.js, Node.js, Java, IA generativa e IoT com ESP32. Belo Horizonte e região · remoto.">
+    <meta name="keywords" content="desenvolvedor júnior, React, Next.js, Node.js, Java, Python, ESP32, IoT, IA, portfólio, Matheus Vieira, Belo Horizonte">
     <meta name="author" content="Matheus Vieira">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Matheus Vieira — Desenvolvedor de Sistemas">
-    <meta property="og:description" content="Portfólio de Matheus Vieira, desenvolvedor de sistemas">
+    <meta name="theme-color" content="#0a0a0b">
+
+    <meta property="og:title" content="Matheus Vieira — Desenvolvedor Full-Stack, IA e IoT">
+    <meta property="og:description" content="Técnico formado pelo SENAI Betim, bolsista destaque. Projetos com React, Next.js, Node.js, Java, Gemini e ESP32.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://matheus-portfolio-kappa.vercel.app">
-    
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Matheus Vieira — Desenvolvedor de Sistemas">
-    <meta name="twitter:description" content="Portfólio de Matheus Vieira, desenvolvedor de sistemas">
+    <meta name="twitter:title" content="Matheus Vieira — Desenvolvedor Full-Stack, IA e IoT">
+    <meta name="twitter:description" content="Portfólio de Matheus Vieira: web, IA, desktop e IoT.">
 </head>
 <body>
-    <!-- Menu de Navegação -->
-    <nav class="navbar">
+    <a class="skip-link" href="#sobre">Pular para o conteúdo</a>
+
+    <header class="navbar" id="navbar">
         <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home">Matheus Vieira</a>
-            </div>
-            <div class="nav-menu" id="nav-menu">
-                <a href="#home" class="nav-link">Home</a>
+            <a href="#home" class="nav-logo" aria-label="Matheus Vieira — início">
+                <span class="logo-mark" aria-hidden="true">M</span>
+                <span class="logo-name">Matheus Vieira</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu" aria-label="Navegação principal">
+                <a href="#home" class="nav-link">Início</a>
                 <a href="#sobre" class="nav-link">Sobre</a>
                 <a href="#tecnologias" class="nav-link">Tecnologias</a>
                 <a href="#projetos" class="nav-link">Projetos</a>
-                <a href="#contato" class="nav-link">Contato</a>
-            </div>
-            <div class="nav-toggle" id="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+                <a href="#contato" class="nav-link nav-cta">Contato</a>
+            </nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
         </div>
-    </nav>
+    </header>
 
-    <!-- Seção Home -->
+    <main>
+    <!-- HERO -->
     <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-avatar">
-                    <img src="/img/1.jpg" alt="Foto de Matheus Vieira - Desenvolvedor" />
-                </div>
-                <p class="hero-badge">Disponível para oportunidades</p>
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <p class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>Disponível para oportunidades · Belo Horizonte e região · remoto</p>
                 <h1 class="hero-title">Matheus Vieira</h1>
-                <p class="hero-subtitle">Desenvolvedor de Sistemas · <span>Backend & Web</span></p>
+                <p class="hero-subtitle">Técnico em Desenvolvimento de Sistemas<br><span>Full-Stack, IA e IoT</span></p>
                 <p class="hero-description">
-                    Construo aplicações web e APIs com JavaScript, Node.js e Java.
-                    Busco minha primeira oportunidade para aplicar o que aprendo em projetos reais e entregar valor desde o primeiro dia.
+                    Formado pelo SENAI Betim como bolsista destaque e orador da turma. Construo aplicações web, APIs e soluções com IA e IoT — e busco minha primeira oportunidade júnior, estágio ou freelance.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-                    <a href="#contato" class="btn btn-secondary">Contato</a>
+                    <a href="#projetos" class="btn btn-primary">Ver projetos <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
+                    <a href="#contato" class="btn btn-secondary">Entrar em contato</a>
                 </div>
+                <ul class="hero-stats" aria-label="Destaques">
+                    <li><strong>SENAI Betim</strong><span>técnico formado · 2026</span></li>
+                    <li><strong>Bolsista destaque</strong><span>e orador da turma</span></li>
+                    <li><strong>9 projetos</strong><span>web · IA · desktop · IoT</span></li>
+                </ul>
+            </div>
+            <div class="hero-visual reveal">
+                <figure class="photo-card">
+                    <img src="img/1.jpg" alt="Foto de Matheus Vieira" width="1298" height="1730" fetchpriority="high" decoding="async">
+                    <figcaption>
+                        <span class="photo-name">Matheus Vieira</span>
+                        <span class="photo-role">Desenvolvedor · BH e região</span>
+                    </figcaption>
+                </figure>
             </div>
         </div>
     </section>
 
-    <!-- Seção Sobre -->
-    <section id="sobre" class="about">
+    <!-- SOBRE -->
+    <section id="sobre" class="section about">
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">Sobre</span>
+            <div class="section-header reveal">
+                <span class="section-label">01 · Sobre</span>
                 <h2 class="section-title">Quem sou eu</h2>
-                <p class="section-subtitle">Desenvolvedor em formação, focado em entregar código limpo e soluções que funcionam.</p>
+                <p class="section-subtitle">Técnico formado, com projetos reais em web, IA, desktop e IoT.</p>
             </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        Cursando Desenvolvimento de Sistemas no SENAI, dedico meu tempo à prática de tecnologias web modernas — JavaScript, Node.js, Java e bancos de dados relacionais.
-                    </p>
-                    <p>
-                        Minha jornada começou com a curiosidade de entender como a web funciona. Hoje, transformo essa curiosidade em projetos reais, como o Aether: uma IA disponível como bot no Discord e como aplicação web.
-                    </p>
-                    <p>
-                        Busco minha primeira oportunidade profissional para crescer em equipe, aprender com mentores experientes e contribuir com entregas consistentes.
-                    </p>
-                    <div class="senai-curriculo">
-                        <h4>Formação — SENAI Desenvolvimento de Sistemas</h4>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>Sou técnico em Desenvolvimento de Sistemas pelo <strong>SENAI CETEM Maria Madalena Nogueira</strong>, em Betim/MG, onde fui bolsista destaque, destaque nos três trimestres e orador da turma. Pretendo cursar Engenharia de Software.</p>
+                    <p>Transformo curiosidade em projetos reais: plataforma de denúncias escolares com IA, sistema de biblioteca em Java, ferramentas com Gemini e soluções IoT com ESP32 e Arduino. Também administro servidor e comunidade online desde os 13 anos e já palestrei sobre cibersegurança para alunos do SESI Betim.</p>
+                    <p>Busco minha primeira oportunidade como desenvolvedor júnior, estagiário ou freelance — uma equipe onde eu possa aprender rápido, receber mentoria e entregar desde o início.</p>
+                    <div class="senai-box">
+                        <h3>Formação e conquistas — SENAI Betim (2026)</h3>
                         <ul>
+                            <li>Bolsista destaque — Remontagens Eletromecânicas S.A.</li>
+                            <li>Orador da turma e aluno homenageado</li>
+                            <li>Destaque nos três trimestres</li>
+                            <li>Palestra de cibersegurança — projeto SECTEAM</li>
                             <li>Lógica de Programação</li>
                             <li>Desenvolvimento de Sistemas</li>
                             <li>Banco de Dados (MySQL, SQLite)</li>
@@ -121,217 +118,238 @@
                     </div>
                 </div>
                 <div class="about-highlights">
-                    <div class="highlight-card">
-                        <h4>Formação Técnica</h4>
+                    <article class="highlight-card reveal">
+                        <span class="highlight-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                        <h3>Formação técnica</h3>
                         <p>Desenvolvimento de Sistemas no SENAI, com foco em backend, bancos de dados e aplicações web.</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h4>Projeto Destaque — Aether</h4>
-                        <p>IA com bot Discord e site web. Navegação inteligente, respostas contextuais e interface focada em privacidade.</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h4>O que busco</h4>
+                    </article>
+                    <article class="highlight-card reveal">
+                        <span class="highlight-icon"><i class="fas fa-robot" aria-hidden="true"></i></span>
+                        <h3>IA aplicada de verdade</h3>
+                        <p>Plataforma de denúncias com Gemini, LexiForge e VeritasOS: IA integrada a produtos reais, não só demos.</p>
+                    </article>
+                    <article class="highlight-card reveal">
+                        <span class="highlight-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span>
+                        <h3>Software + hardware</h3>
+                        <p>Do front-end ao ESP32: sensores, Bluetooth e displays OLED em projetos de automação e IoT.</p>
+                    </article>
+                    <article class="highlight-card reveal">
+                        <span class="highlight-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></span>
+                        <h3>O que busco</h3>
                         <p>Primeira oportunidade como desenvolvedor júnior ou estagiário, em equipe que valorize aprendizado e entrega.</p>
-                    </div>
+                    </article>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Seção Tecnologias -->
-    <section id="tecnologias" class="technologies">
+    <!-- TECNOLOGIAS -->
+    <section id="tecnologias" class="section technologies">
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">Stack</span>
+            <div class="section-header reveal">
+                <span class="section-label">02 · Stack</span>
                 <h2 class="section-title">Tecnologias</h2>
-                <p class="section-subtitle">Ferramentas que utilizo no dia a dia para construir e entregar projetos.</p>
+                <p class="section-subtitle">Ferramentas que utilizo para construir e entregar projetos — do navegador ao microcontrolador.</p>
             </div>
-            <div class="tech-grid">
-                <div class="tech-card">
-                    <i class="fab fa-js-square"></i>
-                    <h3>JavaScript</h3>
-                    <p>Linguagem principal para desenvolvimento web</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fab fa-node-js"></i>
-                    <h3>Node.js</h3>
-                    <p>Runtime para desenvolvimento backend</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fas fa-database"></i>
-                    <h3>MySQL</h3>
-                    <p>Sistema de gerenciamento de banco de dados</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fas fa-database"></i>
-                    <h3>SQLite</h3>
-                    <p>Banco de dados leve e portátil</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fab fa-html5"></i>
-                    <h3>HTML</h3>
-                    <p>Estruturação de conteúdo web</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fab fa-css3-alt"></i>
-                    <h3>CSS</h3>
-                    <p>Estilização e design responsivo</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fab fa-github"></i>
-                    <h3>GitHub</h3>
-                    <p>Controle de versão e colaboração</p>
-                </div>
-                <div class="tech-card">
-                    <i class="fab fa-java"></i>
-                    <h3>Java</h3>
-                    <p>Desenvolvimento backend e aplicações desktop</p>
-                </div>
+
+            <div class="tech-categories">
+                <article class="tech-category reveal">
+                    <header><span class="cat-icon"><i class="fas fa-display" aria-hidden="true"></i></span><div><h3>Front-end</h3><p>Interfaces modernas e responsivas</p></div></header>
+                    <ul class="tech-list">
+                        <li><i class="fab fa-js" aria-hidden="true"></i><span><strong>JavaScript</strong><small>Linguagem principal no front e no back</small></span></li>
+                        <li><i class="fab fa-react" aria-hidden="true"></i><span><strong>React</strong><small>Componentes e interfaces interativas</small></span></li>
+                        <li><i class="fas fa-layer-group" aria-hidden="true"></i><span><strong>Next.js</strong><small>Aplicações web full-stack</small></span></li>
+                        <li><i class="fas fa-code" aria-hidden="true"></i><span><strong>TypeScript</strong><small>Tipagem em projetos como o VeritasOS</small></span></li>
+                        <li><i class="fab fa-html5" aria-hidden="true"></i><span><strong>HTML5</strong><small>Estrutura semântica e acessível</small></span></li>
+                        <li><i class="fab fa-css3-alt" aria-hidden="true"></i><span><strong>CSS3</strong><small>Layout, animações e responsividade</small></span></li>
+                        <li><i class="fas fa-wind" aria-hidden="true"></i><span><strong>Tailwind CSS</strong><small>Estilização rápida e consistente</small></span></li>
+                    </ul>
+                </article>
+
+                <article class="tech-category reveal">
+                    <header><span class="cat-icon"><i class="fas fa-server" aria-hidden="true"></i></span><div><h3>Back-end &amp; desktop</h3><p>APIs, regras de negócio e sistemas</p></div></header>
+                    <ul class="tech-list">
+                        <li><i class="fab fa-node-js" aria-hidden="true"></i><span><strong>Node.js</strong><small>Runtime JavaScript no servidor</small></span></li>
+                        <li><i class="fab fa-java" aria-hidden="true"></i><span><strong>Java</strong><small>Desktop com Swing e arquitetura MVC</small></span></li>
+                        <li><i class="fab fa-python" aria-hidden="true"></i><span><strong>Python</strong><small>Automação, scripts e integrações</small></span></li>
+                        <li><i class="fas fa-plug" aria-hidden="true"></i><span><strong>APIs e integrações</strong><small>Consumo e integração de serviços externos</small></span></li>
+                    </ul>
+                </article>
+
+                <article class="tech-category reveal">
+                    <header><span class="cat-icon"><i class="fas fa-database" aria-hidden="true"></i></span><div><h3>Banco de dados</h3><p>Modelagem e persistência</p></div></header>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-database" aria-hidden="true"></i><span><strong>MySQL</strong><small>Banco relacional e JDBC</small></span></li>
+                        <li><i class="fas fa-leaf" aria-hidden="true"></i><span><strong>MongoDB</strong><small>Banco NoSQL para aplicações web</small></span></li>
+                        <li><i class="fas fa-hard-drive" aria-hidden="true"></i><span><strong>SQLite</strong><small>Banco leve e portátil, embarcado</small></span></li>
+                    </ul>
+                </article>
+
+                <article class="tech-category reveal">
+                    <header><span class="cat-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span><div><h3>IoT &amp; hardware</h3><p>Eletrônica programável</p></div></header>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-microchip" aria-hidden="true"></i><span><strong>ESP32</strong><small>Wi-Fi, Bluetooth e automação</small></span></li>
+                        <li><i class="fas fa-circuit-board" aria-hidden="true"></i><span><strong>Arduino</strong><small>Protótipos e sistemas embarcados</small></span></li>
+                        <li><i class="fas fa-code" aria-hidden="true"></i><span><strong>C++</strong><small>Firmware para microcontroladores</small></span></li>
+                        <li><i class="fas fa-tower-broadcast" aria-hidden="true"></i><span><strong>Sensores &amp; OLED</strong><small>Bluetooth, sensores e displays</small></span></li>
+                    </ul>
+                </article>
+
+                <article class="tech-category reveal">
+                    <header><span class="cat-icon"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></span><div><h3>Ferramentas &amp; IA</h3><p>Versionamento, deploy e IA generativa</p></div></header>
+                    <ul class="tech-list">
+                        <li><i class="fab fa-git-alt" aria-hidden="true"></i><span><strong>Git</strong><small>Controle de versão</small></span></li>
+                        <li><i class="fab fa-github" aria-hidden="true"></i><span><strong>GitHub</strong><small>Repositórios e colaboração</small></span></li>
+                        <li><i class="fas fa-rocket" aria-hidden="true"></i><span><strong>Vercel</strong><small>Deploy de aplicações web</small></span></li>
+                        <li><i class="fas fa-robot" aria-hidden="true"></i><span><strong>IA generativa</strong><small>Integração com a API do Gemini</small></span></li>
+                        <li><i class="fab fa-discord" aria-hidden="true"></i><span><strong>Discord API</strong><small>Bots e automações de comunidade</small></span></li>
+                    </ul>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Seção Projetos -->
-    <section id="projetos" class="projects">
+    <!-- PROJETOS -->
+    <section id="projetos" class="section projects">
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">Portfólio</span>
+            <div class="section-header reveal">
+                <span class="section-label">03 · Portfólio</span>
                 <h2 class="section-title">Projetos</h2>
-                <p class="section-subtitle">Aplicações que desenvolvi para colocar em prática o que aprendo.</p>
+                <p class="section-subtitle">Projetos reais em web, IA, desktop e IoT — código aberto no GitHub.</p>
             </div>
             <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fab fa-discord"></i>
+                <article class="project-card featured reveal">
+                    <div class="project-banner"><i class="fas fa-shield-halved" aria-hidden="true"></i><span class="project-flag">Destaque</span></div>
+                    <div class="project-content">
+                        <h3>Central de Denúncias Escolar</h3>
+                        <p>Sistema de relatos dinâmicos via QR Code com dashboard Kanban para gestão escolar, painéis administrativos e integração com IA.</p>
+                        <ul class="project-tech"><li>Next.js</li><li>React</li><li>MongoDB</li><li>Gemini</li></ul>
+                        <div class="project-links"><a href="https://github.com/matheusgvg/central-denuncias-escolar" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>
                     </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-book" aria-hidden="true"></i></div>
+                    <div class="project-content">
+                        <h3>SGB — Gestão de Biblioteca</h3>
+                        <p>Sistema desktop completo com arquitetura em camadas MVC/DAO, padrões de projeto e gestão ágil via Kanban.</p>
+                        <ul class="project-tech"><li>Java Swing</li><li>MySQL</li><li>JDBC</li><li>MVC</li></ul>
+                        <div class="project-links"><a href="https://github.com/matheusgvg/sistema-gestao-biblioteca" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-feather" aria-hidden="true"></i></div>
+                    <div class="project-content">
+                        <h3>LexiForge</h3>
+                        <p>Uma palavra entra, uma saga sai: gerador de histórias com IA generativa.</p>
+                        <ul class="project-tech"><li>Next.js</li><li>JavaScript</li><li>Gemini AI</li></ul>
+                        <div class="project-links"><a href="https://github.com/matheusgvg/LexiForge" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-dice-d20" aria-hidden="true"></i></div>
+                    <div class="project-content">
+                        <h3>VeritasOS</h3>
+                        <p>Suporte para mestres de Ordem Paranormal: fichas em tempo real, gerador de NPCs com IA e banco local.</p>
+                        <ul class="project-tech"><li>TypeScript</li><li>SQLite</li><li>Gemini</li></ul>
+                        <div class="project-links"><a href="https://github.com/matheusgvg/VeritasOS" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+                    <div class="project-content">
+                        <h3>SmartReader IoT</h3>
+                        <p>Lê arquivos de um cartão de memória e exibe em tela remota sem fios de dados, contornando limites de espaço e conexão.</p>
+                        <ul class="project-tech"><li>C++</li><li>ESP32</li><li>IoT</li></ul>
+                        <div class="project-links"><a href="https://github.com/matheusgvg/SmartReader-IoT" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-user-shield" aria-hidden="true"></i></div>
+                    <div class="project-content">
+                        <h3>CyberSecurity SESI — SECTEAM</h3>
+                        <p>Interface e materiais da palestra sobre Segurança na Internet que ministrei para alunos do SESI Betim.</p>
+                        <ul class="project-tech"><li>HTML</li><li>CSS</li><li>Cibersegurança</li></ul>
+                        <div class="project-links"><a href="https://github.com/matheusgvg/CyberSecurity-Sesi" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fab fa-discord" aria-hidden="true"></i></div>
                     <div class="project-content">
                         <h3>Aether Bot</h3>
-                        <p>
-                            Bot do Discord com IA espacial, projetado para oferecer navegação inteligente, 
-                            respostas contextuais e interação via chat. Focado em privacidade e personalização.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">Discord API</span>
-                            <span class="tech-tag">IA</span>
-                        </div>
+                        <p>Bot do Discord com IA espacial, projetado para oferecer navegação inteligente, respostas contextuais e interação via chat. Focado em privacidade e personalização.</p>
+                        <ul class="project-tech"><li>JavaScript</li><li>Node.js</li><li>Discord API</li><li>IA</li></ul>
                         <div class="project-links">
-                            <a href="https://github.com/matheusgvg/Aether" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://discord.gg/cqTEq3re6D" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-discord"></i> Discord
-                            </a>
+                            <a href="https://github.com/matheusgvg/Aether" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            <a href="https://discord.gg/cqTEq3re6D" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-discord" aria-hidden="true"></i> Discord</a>
                         </div>
                     </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-globe"></i>
-                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-globe" aria-hidden="true"></i></div>
                     <div class="project-content">
                         <h3>Aether Site</h3>
-                        <p>
-                            Site da IA Aether com visual espacial moderno. Interface focada em privacidade, 
-                            leveza e personalização para uma experiência fluida e interativa.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                        </div>
+                        <p>Site da IA Aether com visual espacial moderno. Interface focada em privacidade, leveza e personalização para uma experiência fluida e interativa.</p>
+                        <ul class="project-tech"><li>JavaScript</li><li>Node.js</li><li>HTML</li><li>CSS</li></ul>
                         <div class="project-links">
-                            <a href="https://github.com/matheusgvg/aether-site" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://aether-site-ten.vercel.app" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a>
+                            <a href="https://github.com/matheusgvg/aether-site" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            <a href="https://aether-site-ten.vercel.app" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo</a>
                         </div>
                     </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-globe"></i>
-                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-banner"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
                     <div class="project-content">
                         <h3>Portfólio Pessoal</h3>
-                        <p>
-                            Site pessoal responsivo com design moderno, hospedado na Vercel.
-                            Desenvolvido com HTML, CSS e JavaScript puro.
-                        </p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                        </div>
+                        <p>Site pessoal responsivo com design moderno, hospedado na Vercel. Desenvolvido com HTML, CSS e JavaScript puro.</p>
+                        <ul class="project-tech"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vercel</li></ul>
                         <div class="project-links">
-                            <a href="https://github.com/matheusgvg/matheus-portfolio" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://matheus-portfolio.vercel.app" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-external-link-alt"></i> Demo
-                            </a>
+                            <a href="https://github.com/matheusgvg/matheus-portfolio" class="btn btn-small btn-ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            <a href="https://matheus-portfolio-kappa.vercel.app" class="btn btn-small btn-primary" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo</a>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Seção Contato -->
-    <section id="contato" class="contact">
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
         <div class="container">
-            <div class="section-header">
-                <span class="section-label">Contato</span>
+            <div class="contact-card reveal">
+                <span class="section-label">04 · Contato</span>
                 <h2 class="section-title">Vamos conversar</h2>
-                <p class="section-subtitle">Aberto a oportunidades, projetos e conexões. Escolha o canal que preferir.</p>
-            </div>
-            <div class="contact-content">
+                <p class="section-subtitle">Aberto a vagas júnior, estágio e freelance. Belo Horizonte e região · trabalho remoto. Respondo rápido por e-mail e LinkedIn.</p>
+                <a class="contact-email" href="mailto:mathvieira2608@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> mathvieira2608@gmail.com</a>
                 <div class="social-links">
-                    <a href="https://github.com/matheusgvg" class="social-link" title="GitHub">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/matheusgvg/" class="social-link" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://instagram.com/math_gus" class="social-link" title="Instagram">
-                        <i class="fab fa-instagram"></i>
-                        <span>Instagram</span>
-                    </a>
-                    <a href="https://discord.gg/cqTEq3re6D" class="social-link" title="Discord">
-                        <i class="fab fa-discord"></i>
-                        <span>Discord</span>
-                    </a>
-                    <a href="mailto:mathvieira2608@gmail.com" class="social-link" title="Email">
-                        <i class="fas fa-envelope"></i>
-                        <span>Email</span>
-                    </a>
+                    <a href="https://github.com/matheusgvg" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+                    <a href="https://www.linkedin.com/in/matheusgvg/" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
+                    <a href="https://instagram.com/math_gus" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i><span>Instagram</span></a>
+                    <a href="https://discord.gg/cqTEq3re6D" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-discord" aria-hidden="true"></i><span>Discord</span></a>
+                    <button type="button" class="social-link" id="copy-email"><i class="fas fa-copy" aria-hidden="true"></i><span>Copiar e-mail</span></button>
                 </div>
             </div>
         </div>
     </section>
+    </main>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p class="footer-quote" id="footer-quote">
-                    "A tecnologia é melhor quando une as pessoas." - Matt Mullenweg
-                </p>
-                <p class="footer-copyright">
-                    © 2026 Matheus Vieira. Todos os direitos reservados.
-                </p>
-            </div>
+        <div class="container footer-inner">
+            <p class="footer-quote" id="footer-quote">"A tecnologia é melhor quando une as pessoas." — Matt Mullenweg</p>
+            <p class="footer-copyright">© 2026 Matheus Vieira · Belo Horizonte e região · Feito com HTML, CSS e JavaScript</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js" defer></script>
 </body>
-</html> 
+</html>
