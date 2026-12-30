@@ -1,89 +1,134 @@
-# matheus-portfolio
+# Matheus Vieira — Portfólio
 
-[![Version](https://img.shields.io/badge/version-v0.0.1-purple.svg)](CHANGELOG.md)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-active-brightgreen.svg)]()
+[![Status](https://img.shields.io/badge/status-ativo-brightgreen.svg)]()
+[![Licença](https://img.shields.io/badge/licença-MIT-blue.svg)](LICENSE)
+[![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 
-Portfólio pessoal moderno e responsivo de Matheus Vieira, estudante de Desenvolvimento de Sistemas no SENAI. Apresenta seus conhecimentos em JavaScript, Node.js, Java, bancos de dados (MySQL, SQLite), projetos como "Aether" (IA espacial) e formas de contato. Site seguro e responsivo, desenvolvido para facilitar a apresentação profissional no GitHub.
+Portfólio pessoal de **Matheus Vieira**, técnico em Desenvolvimento de Sistemas formado pelo SENAI Betim, bolsista destaque e orador da turma. O site apresenta sua formação, tecnologias, projetos em web, IA, desktop e IoT e formas de contato.
 
-## 📋 Índice
+🌐 **Site publicado:** https://matheus-portfolio-kappa.vercel.app
 
-- [🚀 Características](#-características)
-- [🛠️ Tecnologias Utilizadas](#️-tecnologias-utilizadas)
-- [📱 Seções do Portfólio](#-seções-do-portfólio)
-- [🎨 Paleta de Cores](#-paleta-de-cores)
-- [🔒 Recursos de Segurança](#-recursos-de-segurança)
-- [📄 Licença](#-licença)
-- [🤝 Contribuição](#-contribuição)
-- [📝 Changelog](#-changelog)
+## Sobre
 
-## 🚀 Características
+- Técnico em Desenvolvimento de Sistemas pelo SENAI CETEM Maria Madalena Nogueira
+- Bolsista destaque da Remontagens Eletromecânicas S.A.
+- Orador da turma e aluno homenageado
+- Destaque nos três trimestres
+- Interesse em Engenharia de Software
+- Disponível para vagas júnior, estágio e freelance
+- Base em Belo Horizonte e região, com possibilidade de trabalho remoto
 
-- **Design Moderno**: Interface limpa e elegante com paleta de cores roxa
-- **Totalmente Responsivo**: Adaptado para desktop, tablet e mobile
-- **Navegação Suave**: Scroll suave entre seções
-- **Menu Mobile**: Menu hambúrguer para dispositivos móveis
-- **Animações**: Efeitos visuais suaves e interativos
-- **Acessibilidade**: Suporte a preferências de redução de movimento
-- **Performance**: Otimizado para carregamento rápido
-- **Segurança**: Proteções contra XSS, rate limiting e validação de entrada
+## Tecnologias
 
-## 🛠️ Tecnologias Utilizadas
+### Front-end
 
-- **HTML5**: Estrutura semântica e acessível
-- **CSS3**: Estilos modernos com Flexbox e Grid
-- **JavaScript**: Interatividade e funcionalidades dinâmicas
-- **Font Awesome**: Ícones profissionais
-- **Google Fonts**: Tipografia Poppins
+- HTML5 e CSS3
+- JavaScript
+- React e Next.js
+- TypeScript
+- Tailwind CSS
 
-## 📱 Seções do Portfólio
+### Back-end e desktop
 
-1. **Home**: Apresentação pessoal com avatar e descrição
-2. **Sobre**: Informações detalhadas sobre experiência, interesses e currículo SENAI
-3. **Tecnologias**: Stack de tecnologias dominadas (JavaScript, Node.js, Java, MySQL, SQLite, HTML, CSS, GitHub)
-4. **Projetos**: Cards com projetos desenvolvidos (Aether IA, Site Guss)
-5. **Contato**: Links para redes sociais e email
+- Node.js
+- Java e Java Swing
+- Python
+- APIs e integrações
+- Arquitetura MVC e padrões de projeto
 
-## 🎨 Paleta de Cores
+### Dados e infraestrutura
 
-- **Fundo Escuro**: `#1E1B2E`
-- **Fundo Claro**: `#F5F3FF`
-- **Roxo Primário**: `#8A2BE2`
-- **Texto Primário**: `#E0DFF5`
-- **Texto Secundário**: `#A9A3C1`
+- MySQL
+- MongoDB
+- SQLite
+- JDBC
+- Git e GitHub
+- Vercel
 
-## 🔒 Recursos de Segurança
+### IoT e IA
 
-- **Content Security Policy (CSP)**: Proteção contra XSS
-- **Rate Limiting**: Limitação de requisições para prevenir spam
-- **Sanitização de Entrada**: Validação e limpeza de dados
-- **Validação de URL**: Verificação de domínios permitidos
-- **Headers de Segurança**: Proteções adicionais do navegador
-- **Fallbacks Seguros**: Alternativas para funcionalidades críticas
+- ESP32 e Arduino
+- C++
+- Sensores e displays OLED
+- IA generativa e API do Gemini
+- Discord API
 
-## 📄 Licença
+## Projetos em destaque
 
-Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Central de Denúncias Escolar](https://github.com/matheusgvg/central-denuncias-escolar) | Plataforma de relatos escolares via QR Code, dashboard Kanban e gestão administrativa com IA | Next.js, React, MongoDB, Gemini |
+| [SGB — Gestão de Biblioteca](https://github.com/matheusgvg/sistema-gestao-biblioteca) | Sistema desktop em camadas MVC/DAO para gerenciamento de biblioteca | Java Swing, MySQL, JDBC |
+| [LexiForge](https://github.com/matheusgvg/LexiForge) | Gerador de histórias a partir de uma palavra usando IA generativa | Next.js, JavaScript, Gemini |
+| [VeritasOS](https://github.com/matheusgvg/VeritasOS) | Ferramenta para mestres de RPG com fichas, NPCs com IA e banco local | TypeScript, SQLite, Gemini |
+| [SmartReader IoT](https://github.com/matheusgvg/SmartReader-IoT) | Leitura remota de arquivos armazenados em cartão de memória | C++, ESP32, IoT |
+| [SECTEAM](https://github.com/matheusgvg/CyberSecurity-Sesi) | Materiais e interface de palestra sobre segurança na internet | HTML, CSS, Cibersegurança |
+| [Aether Bot](https://github.com/matheusgvg/Aether) | Bot do Discord com IA para interações contextuais e navegação inteligente | JavaScript, Node.js, Discord API |
+| [Aether Site](https://github.com/matheusgvg/aether-site) | Site da experiência Aether com interface moderna e interativa | JavaScript, HTML, CSS |
 
-## 🤝 Contribuição
+## Funcionalidades do portfólio
 
-Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
+- Navegação fixa com seção ativa
+- Menu responsivo para dispositivos móveis
+- Layout adaptado para desktop, tablet e celular
+- Animações de entrada com Intersection Observer
+- Acessibilidade com foco no teclado e suporte a movimento reduzido
+- Botão para voltar ao topo
+- Cópia do e-mail com notificação
+- Meta tags de SEO e compartilhamento social
+- CSP e headers de segurança configurados no HTML
+- Favicon personalizado em SVG
 
-## 📝 Changelog
+## Estrutura do projeto
 
-Veja o [CHANGELOG.md](CHANGELOG.md) para um histórico completo de todas as mudanças e versões.
+```text
+matheus-portfolio/
+├── img/          # Fotos e recursos visuais
+├── index.html    # Estrutura e conteúdo do portfólio
+├── styles.css    # Layout, temas e responsividade
+├── script.js     # Navegação, animações e interação
+├── package.json  # Metadados e comandos do projeto
+├── README.md
+├── CHANGELOG.md
+├── INSTALACAO.md
+├── LICENSE
+└── LICENSE.md
+```
 
-**Versão Atual**: v0.0.1 - 2024-12-19
+## Executar localmente
 
-### Principais Funcionalidades da v0.0.1:
-- ✅ Estrutura base do portfólio responsivo
-- ✅ Design moderno com paleta roxa
-- ✅ Seções: Home, Sobre, Tecnologias, Projetos, Contato
-- ✅ Funcionalidades JavaScript interativas
-- ✅ Recursos de segurança avançados
-- ✅ Projetos: Aether Bot e Aether Site
-- ✅ Documentação completa
+Não há dependências externas de build ou instalação necessárias. Na raiz do projeto, execute:
+
+```bash
+npm start
+```
+
+Ou use o servidor HTTP do Python:
+
+```bash
+python -m http.server 8000
+```
+
+Depois, acesse: http://localhost:8000
+
+## Contato
+
+- E-mail: [mathvieira2608@gmail.com](mailto:mathvieira2608@gmail.com)
+- GitHub: https://github.com/matheusgvg
+- LinkedIn: https://www.linkedin.com/in/matheusgvg/
+- Instagram: https://instagram.com/math_gus
+- Discord: https://discord.gg/cqTEq3re6D
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+
+## Histórico
+
+Consulte o [CHANGELOG.md](CHANGELOG.md) para acompanhar as versões e mudanças do projeto.
 
 ---
 
-Desenvolvido por Matheus Vieira
+Desenvolvido por **Matheus Vieira** · © 2026
